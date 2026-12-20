@@ -9,6 +9,7 @@ import UserList from "@/components/UserList.tsx";
 import CounterWithoutState from "@/components/CounterWithoutState.tsx";
 import FunctionalComponentWithState from "@/components/FunctionalComponentWithState.tsx";
 import ClassComponentWithState from "@/components/ClassComponentWithState.tsx";
+import Counter from "@/components/Counter.tsx";
 //import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -58,6 +59,10 @@ function App() {
 
             <Card title="Counter With State With Class">
                 <ClassComponentWithState/>
+            </Card>
+
+            <Card title="Counter">
+                <Counter/>
             </Card>
             {/*</Layout>*/}
         </LayoutWithTitle>
