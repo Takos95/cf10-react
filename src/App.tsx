@@ -12,6 +12,7 @@ import ClassComponentWithState from "@/components/ClassComponentWithState.tsx";
 import Counter from "@/components/Counter.tsx";
 import CounterWithMoreStates from "@/components/CounterWithMoreStates.tsx";
 import CounterAdvanced from "@/components/CounterAdvanced.tsx";
+import NameChanger from "@/components/NameChanger.tsx";
 //import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -74,6 +75,12 @@ function App() {
             <Card title="Counter Advanced">
                 <CounterAdvanced/>
             </Card>
+
+            <Card title="">
+                <NameChanger/>
+            </Card>
+
+
             {/*</Layout>*/}
         </LayoutWithTitle>
 
