@@ -14,6 +14,7 @@ import CounterWithMoreStates from "@/components/CounterWithMoreStates.tsx";
 import CounterAdvanced from "@/components/CounterAdvanced.tsx";
 import NameChanger from "@/components/NameChanger.tsx";
 import StateWithArray from "@/components/StateWithArray.tsx";
+import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCustomHook.tsx";
 //import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -83,6 +84,10 @@ function App() {
 
             <Card title="">
                 <StateWithArray/>
+            </Card>
+
+            <Card title="">
+                <CounterAdvancedWithCustomHook/>
             </Card>
 
             {/*</Layout>*/}
