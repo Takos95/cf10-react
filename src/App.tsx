@@ -16,6 +16,7 @@ import NameChanger from "@/components/NameChanger.tsx";
 import StateWithArray from "@/components/StateWithArray.tsx";
 import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCustomHook.tsx";
 import NameChangerWithEffect from "@/components/NameChangerWithEffect.tsx";
+import Timer from "@/components/Timer.tsx";
 //import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -93,6 +94,10 @@ function App() {
 
             <Card title="">
                 <NameChangerWithEffect/>
+            </Card>
+
+            <Card title="">
+                <Timer/>
             </Card>
 
             {/*</Layout>*/}
