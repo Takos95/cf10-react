@@ -17,6 +17,7 @@ import StateWithArray from "@/components/StateWithArray.tsx";
 import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCustomHook.tsx";
 import NameChangerWithEffect from "@/components/NameChangerWithEffect.tsx";
 import Timer from "@/components/Timer.tsx";
+import CountDown from "@/components/CountDown.tsx";
 //import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -98,6 +99,10 @@ function App() {
 
             <Card title="">
                 <Timer/>
+            </Card>
+
+            <Card title="">
+                <CountDown/>
             </Card>
 
             {/*</Layout>*/}
