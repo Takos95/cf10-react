@@ -5,7 +5,7 @@ const AutoRedirect = () => {
     useEffect(() => {
         const timer = setTimeout(() => {
             document.location = "https://google.com"
-        }, 10000)
+        }, 100000)
 
         return () => clearTimeout(timer)
     }, [])
