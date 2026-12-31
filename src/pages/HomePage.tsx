@@ -1,3 +1,5 @@
+import {Link} from "react-router";
+
 const HomePage = () => {
     const links = [
         {path: '/', label: "Home Page"},
@@ -11,12 +13,12 @@ const HomePage = () => {
 
             <div className="flex flex-col items-start max-w-sm mx-auto gap-4">
                 {links.map((link) => (
-                    <a
+                    <Link
                         key={link.label}
-                        className="w-full text-left px-4 bg-cf-dark-gray hover:bg-cf-dark-redtext-white rounded"
-                        href="/">
+                        className="w-full text-left px-4 bg-cf-dark-gray hover:bg-cf-dark-red text-white rounded"
+                        to={link.path}>
                         {link.label}
-                    </a>
+                    </Link>
                 ))}
             </div>
         </>

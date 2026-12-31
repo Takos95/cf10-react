@@ -160,6 +160,7 @@ function App() {
         <Routes>
             <Route path="/" element={<HomePage/>} />
             <Route path="timer" element={<Timer/>} />
+            <Route path="name-changer" element={<NameChanger/>} />
         </Routes>
 
     </>
