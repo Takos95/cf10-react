@@ -29,17 +29,17 @@ const Timer = () => {
                     Timer: {seconds} seconds
                 </h2>
                 <div className="space-x-2">
-                    <button className="px4 py-2 bg-green-500 text-white rounded"
+                    <button className="px8 py-2 bg-green-500 text-white rounded"
                     onClick={handlerStart}>
                         Start
                     </button>
 
-                    <button className="px4 py-2 bg-red-500 text-white rounded"
+                    <button className="px8 py-2 bg-red-500 text-white rounded"
                     onClick={handlerStop}>
                         Stop
                     </button>
 
-                    <button className="px4 py-2 bg-gray-500 text-white rounded"
+                    <button className="px8 py-2 bg-gray-500 text-white rounded"
                     onClick={handlerReset}>
                         Reset
                     </button>
