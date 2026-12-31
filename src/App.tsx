@@ -160,12 +160,16 @@ function App() {
 
         <Routes>
             <Route path="/" element={<HomePage/>} />
-            <Route path="timer" element={<Timer/>} />
+            <Route path="timer?" element={<Timer/>} />
             <Route path="name-changer" element={<NameChanger/>} />
 
             <Route path="users">
                 <Route path=":userId" element={<UserPage/>} />
             </Route>
+
+            {/*<Route path="files/*" element={<File/>} />    κανει catch all απο τον φακελο files*/}
+            {/*const params = useParams()*/}
+            {/*const filePath = params["*"]*/}
         </Routes>
 
     </>
